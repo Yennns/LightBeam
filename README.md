@@ -1,13 +1,12 @@
 # LightBeam
 
-A Lightroom plugin for managing custom metadata with ease. Add custom metadata fields to your catalogs, and export/import them to/from CSV files for bulk editing.
+A Lightroom plugin for managing custom metadata. Add custom metadata fields to your catalogs, and export/import them to/from CSV files for bulk editing.
 
 ## Features
 
-- **Define Custom Metadata**: Create and manage custom metadata fields tailored to your needs
+- **Define Custom Metadata**: Create and manage custom metadata fields in a json-like manner
 - **Export Metadata**: Export photos and their custom metadata to CSV format, including capture timestamps
 - **Import Metadata**: Bulk import metadata from CSV files back into Lightroom
-- **Flexible Configuration**: Simple configuration system for defining metadata fields
 
 **Note**: Custom metadata is stored in catalog-files and is only available within Lightroom. No data is stored in the image-files.
 
@@ -32,15 +31,15 @@ Examples are provided in the file
 
 ### Exporting Metadata
 
-1. Select photos in your Lightroom library
-2. Go to **Library -> Plug-in Extras ->Export Metadata**
+1. Select images in your Lightroom library
+2. Go to **Library -> Plug-in Extras -> Export Metadata**
 3. Choose a location and filename for the CSV file
 4. The export will include the photo filename, capture timestamp, and all custom metadata fields
 
 ### Importing Metadata
 
 1. Prepare a CSV file with metadata (can be exported from this plugin or created manually)
-2. Select a photo of the catalog with the photos to update. Only files in that catalog will be updated
+2. Select an image of the catalog with the photos to update. Only files in that catalog will be updated
 3. Go to **Library -> Plug-in Extras -> Import Metadata**
 4. Select your CSV file
 5. The plugin will match photos by filename and update their metadata
